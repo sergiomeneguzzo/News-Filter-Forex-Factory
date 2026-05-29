@@ -1,0 +1,17 @@
+# MetaTrader 5 compiled files
+*.ex5
+*.log
+
+# Cached news files (downloaded at runtime, not committed)
+FF_News_*.txt
+
+# MT5 state files
+*.json
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# Windows
+Thumbs.db
+Desktop.ini
