@@ -1,4 +1,8 @@
-# NewsFilter — ForexFactory High-Impact News Filter for MT5
+<p align="center">
+  <img src="assets/banner.svg" alt="News Filter Forex Factory" width="100%">
+</p>
+
+# News Filter Forex Factory
 
 A MQL5 library that blocks trading during high-impact Forex Factory news events. Designed for use with prop firm EAs (FTMO, FundingPips, etc.) and any custom MT5 strategy.
 

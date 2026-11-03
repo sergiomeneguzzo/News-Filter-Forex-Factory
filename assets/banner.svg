@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="280" viewBox="0 0 1280 280">
+  <rect width="1280" height="280" rx="12" fill="#0d1117"/>
+  <rect x="952" y="70" width="72" height="140" rx="4" fill="#f85149" opacity="0.12"/>
+  <line x1="760" y1="168" x2="1216" y2="168" stroke="#30363d" stroke-width="1.5"/>
+  <g stroke="#8b949e" stroke-width="1.5" stroke-linecap="round" opacity="0.7">
+    <line x1="800" y1="160" x2="800" y2="176"/>
+    <line x1="868" y1="160" x2="868" y2="176"/>
+    <line x1="1090" y1="160" x2="1090" y2="176"/>
+    <line x1="1160" y1="160" x2="1160" y2="176"/>
+  </g>
+  <line x1="988" y1="96" x2="988" y2="176" stroke="#f85149" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="988" cy="96" r="4" fill="#f85149"/>
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="72" y="132" fill="#f0f6fc" font-size="48" font-weight="700" letter-spacing="-0.5">News Filter Forex Factory</text>
+    <text x="74" y="176" fill="#8b949e" font-size="21">Pause MetaTrader 5 Expert Advisors around high-impact news</text>
+  </g>
+</svg>
