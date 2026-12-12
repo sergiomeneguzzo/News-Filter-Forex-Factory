@@ -6,9 +6,7 @@
 
 A MQL5 library that blocks trading during high-impact Forex Factory news events. Designed for use with prop firm EAs (FTMO, FundingPips, etc.) and any custom MT5 strategy.
 
-<p align="center">
-  <img src="assets/how-it-works.svg" alt="Timeline: trading pauses for 5 minutes either side of each high-impact news event" width="100%">
-</p>
+![Forex Factory Calendar](MQL5/public/forexfactory.png)
 
 ---
 
